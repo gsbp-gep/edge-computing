@@ -1,0 +1,760 @@
+2026-02-12 16:13:01,681 - __main__ - INFO - start initializing...
+2026-02-12 16:13:01,814 - classes.services.device_service - ERROR - could not open port '/dev/ttyUSB0': FileNotFoundError(2, 'Le chemin d’accès spécifié est introuvable.', None, 3)
+2026-02-12 16:13:01,815 - classes.services.device_service - ERROR - Not enable to register device PV_ANALYZER in house juajami
+2026-02-12 16:13:01,818 - classes.services.device_service - ERROR - could not open port '/dev/ttyUSB0': FileNotFoundError(2, 'Le chemin d’accès spécifié est introuvable.', None, 3)
+2026-02-12 16:13:01,818 - classes.services.device_service - ERROR - Not enable to register device HOME1_TEMP in house juajami
+2026-02-12 16:13:01,821 - classes.services.device_service - ERROR - could not open port '/dev/ttyUSB0': FileNotFoundError(2, 'Le chemin d’accès spécifié est introuvable.', None, 3)
+2026-02-12 16:13:01,822 - classes.services.device_service - ERROR - Not enable to register device HOME2_TEMP in house juajami
+2026-02-12 16:13:01,825 - classes.services.device_service - ERROR - could not open port '/dev/ttyUSB0': FileNotFoundError(2, 'Le chemin d’accès spécifié est introuvable.', None, 3)
+2026-02-12 16:13:01,825 - classes.services.device_service - ERROR - Not enable to register device GRID_ANALYZER in house africataterre
+2026-02-12 16:13:01,828 - classes.services.device_service - ERROR - could not open port '/dev/ttyUSB0': FileNotFoundError(2, 'Le chemin d’accès spécifié est introuvable.', None, 3)
+2026-02-12 16:13:01,828 - classes.services.device_service - ERROR - Not enable to register device LUX_1 in house africataterre
+2026-02-12 16:13:01,831 - classes.services.device_service - ERROR - could not open port '/dev/ttyUSB0': FileNotFoundError(2, 'Le chemin d’accès spécifié est introuvable.', None, 3)
+2026-02-12 16:13:01,831 - classes.services.device_service - ERROR - Not enable to register device LUX_2 in house africataterre
+2026-02-12 16:13:01,832 - classes.services.device_service - ERROR - 'NoneType' object has no attribute 'connect'
+2026-02-12 16:13:01,833 - classes.services.device_service - ERROR - Not enable to register device DC_ANALYZER in house juajami
+2026-02-12 16:20:59,493 - __main__ - INFO - start initializing...
+2026-02-12 16:20:59,701 - classes.services.device_service - ERROR - 'NoneType' object has no attribute 'connect'
+2026-02-12 16:20:59,701 - classes.services.device_service - ERROR - Not enable to register device DC_ANALYZER in house juajami
+2026-02-12 16:20:59,702 - classes.services.device_service - INFO - 6 devices registered successfuly!
+2026-02-12 16:20:59,702 - __main__ - INFO - start data scrapping
+2026-02-12 16:20:59,703 - __main__ - INFO - data acquisition interval: 60s
+2026-02-12 16:21:00,234 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:21:00,234 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:01,265 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:21:01,265 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:02,291 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:21:02,292 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:03,319 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:21:03,319 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:04,329 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:21:04,329 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:06,393 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:21:06,393 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:07,416 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:21:07,416 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:09,489 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:21:09,489 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:10,518 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:21:10,518 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:12,568 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:21:12,568 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:13,576 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:21:13,576 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:14,603 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:21:14,603 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:15,630 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:21:15,630 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:16,647 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:21:16,648 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:17,652 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:21:17,652 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:18,659 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:21:18,659 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:19,685 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:21:19,685 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:20,714 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:21:20,715 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:21,719 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:21:21,719 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:22,737 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:21:22,738 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:23,743 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:21:23,743 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:25,786 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-02-12 16:21:25,787 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:21:27,850 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-02-12 16:21:27,851 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:30,788 - __main__ - INFO - start initializing...
+2026-02-12 16:22:30,993 - classes.services.device_service - ERROR - 'NoneType' object has no attribute 'connect'
+2026-02-12 16:22:30,994 - classes.services.device_service - ERROR - Not enable to register device DC_ANALYZER in house juajami
+2026-02-12 16:22:30,994 - classes.services.device_service - INFO - 6 devices registered successfuly!
+2026-02-12 16:22:30,994 - __main__ - INFO - start data scrapping
+2026-02-12 16:22:30,995 - __main__ - INFO - data acquisition interval: 60s
+2026-02-12 16:22:31,529 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:22:31,530 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:32,556 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:22:32,556 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:33,569 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:22:33,569 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:34,588 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:22:34,589 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:35,598 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:22:35,598 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:37,652 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:22:37,653 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:38,672 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:22:38,672 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:40,728 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:22:40,729 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:41,758 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:22:41,759 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:43,810 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:22:43,811 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:44,839 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:22:44,839 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:45,854 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:22:45,854 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:46,884 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:22:46,884 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:47,913 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:22:47,914 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:48,941 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:22:48,942 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:49,973 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:22:49,974 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:50,989 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:22:50,989 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:52,002 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:22:52,002 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:53,028 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:22:53,029 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:54,058 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:22:54,059 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:55,089 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:22:55,089 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:57,146 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-02-12 16:22:57,147 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:22:59,204 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-02-12 16:22:59,205 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:01,262 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:24:01,263 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:02,293 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:24:02,293 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:03,321 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:24:03,322 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:04,338 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:24:04,338 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:05,362 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:24:05,363 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:07,433 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:24:07,434 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:08,449 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:24:08,450 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:10,512 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:24:10,513 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:11,529 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:24:11,530 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:13,578 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:24:13,579 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:14,605 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:24:14,606 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:15,635 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:24:15,635 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:16,662 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:24:16,662 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:17,693 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:24:17,694 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:18,724 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:24:18,725 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:19,746 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:24:19,747 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:20,762 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:24:20,763 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:21,781 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:24:21,781 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:22,810 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:24:22,811 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:23,841 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:24:23,841 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:24,859 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:24:24,859 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:26,911 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-02-12 16:24:26,911 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:24:28,967 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-02-12 16:24:28,968 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:31,032 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:25:31,032 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:32,047 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:25:32,048 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:33,075 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:25:33,076 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:34,104 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:25:34,105 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:35,134 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:25:35,134 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:37,210 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:25:37,211 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:38,225 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:25:38,226 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:40,282 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:25:40,283 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:41,313 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:25:41,314 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:43,367 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:25:43,368 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:44,384 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:25:44,384 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:45,411 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:25:45,412 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:46,427 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:25:46,428 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:47,455 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:25:47,456 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:48,482 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:25:48,483 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:49,512 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:25:49,513 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:50,543 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:25:50,543 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:51,561 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:25:51,562 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:52,578 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:25:52,579 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:53,608 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:25:53,609 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:54,637 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:25:54,638 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:56,697 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-02-12 16:25:56,697 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:25:58,757 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-02-12 16:25:58,758 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:00,833 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:27:00,833 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:01,847 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:27:01,847 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:02,878 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:27:02,878 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:03,889 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:27:03,890 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:04,902 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:27:04,903 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:06,951 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:27:06,952 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:07,961 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:27:07,961 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:10,013 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:27:10,013 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:11,032 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:27:11,032 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:13,090 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:27:13,090 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:14,110 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:27:14,110 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:15,115 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:27:15,115 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:16,131 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:27:16,132 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:17,163 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:27:17,163 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:18,188 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:27:18,189 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:19,207 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:27:19,207 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:20,236 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:27:20,237 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:21,254 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:27:21,255 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:22,261 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:27:22,263 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:23,270 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:27:23,271 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:24,287 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:27:24,287 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:26,335 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-02-12 16:27:26,336 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:27:28,379 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-02-12 16:27:28,381 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:28:32,393 - __main__ - INFO - start initializing...
+2026-02-12 16:28:32,398 - classes.services.device_service - ERROR - could not open port 'COM5': FileNotFoundError(2, 'Le fichier spécifié est introuvable.', None, 2)
+2026-02-12 16:28:32,399 - classes.services.device_service - ERROR - Not enable to register device PV_ANALYZER in house juajami
+2026-02-12 16:28:32,401 - classes.services.device_service - ERROR - could not open port 'COM5': FileNotFoundError(2, 'Le fichier spécifié est introuvable.', None, 2)
+2026-02-12 16:28:32,401 - classes.services.device_service - ERROR - Not enable to register device HOME1_TEMP in house juajami
+2026-02-12 16:28:32,404 - classes.services.device_service - ERROR - could not open port 'COM5': FileNotFoundError(2, 'Le fichier spécifié est introuvable.', None, 2)
+2026-02-12 16:28:32,405 - classes.services.device_service - ERROR - Not enable to register device HOME2_TEMP in house juajami
+2026-02-12 16:28:32,407 - classes.services.device_service - ERROR - could not open port 'COM5': FileNotFoundError(2, 'Le fichier spécifié est introuvable.', None, 2)
+2026-02-12 16:28:32,408 - classes.services.device_service - ERROR - Not enable to register device GRID_ANALYZER in house africataterre
+2026-02-12 16:28:32,410 - classes.services.device_service - ERROR - could not open port 'COM5': FileNotFoundError(2, 'Le fichier spécifié est introuvable.', None, 2)
+2026-02-12 16:28:32,411 - classes.services.device_service - ERROR - Not enable to register device LUX_1 in house africataterre
+2026-02-12 16:28:32,413 - classes.services.device_service - ERROR - could not open port 'COM5': FileNotFoundError(2, 'Le fichier spécifié est introuvable.', None, 2)
+2026-02-12 16:28:32,414 - classes.services.device_service - ERROR - Not enable to register device LUX_2 in house africataterre
+2026-02-12 16:28:32,415 - classes.services.device_service - ERROR - 'NoneType' object has no attribute 'connect'
+2026-02-12 16:28:32,415 - classes.services.device_service - ERROR - Not enable to register device DC_ANALYZER in house juajami
+2026-02-12 16:29:08,120 - __main__ - INFO - start initializing...
+2026-02-12 16:29:08,351 - classes.services.device_service - ERROR - 'NoneType' object has no attribute 'connect'
+2026-02-12 16:29:08,352 - classes.services.device_service - ERROR - Not enable to register device DC_ANALYZER in house juajami
+2026-02-12 16:29:08,352 - classes.services.device_service - INFO - 6 devices registered successfuly!
+2026-02-12 16:29:08,353 - __main__ - INFO - start data scrapping
+2026-02-12 16:29:08,353 - __main__ - INFO - data acquisition interval: 60s
+2026-02-12 16:29:08,893 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:29:08,894 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:29:09,933 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:29:09,934 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:29:10,947 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:29:10,948 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:29:11,971 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:29:11,972 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:29:12,985 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:29:12,986 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:29:15,037 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:29:15,038 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:29:16,063 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:29:16,063 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:29:18,137 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:29:18,138 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:29:19,169 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:29:19,170 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:29:21,233 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:29:21,234 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:29:22,255 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:29:22,255 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:07,907 - __main__ - INFO - start initializing...
+2026-02-12 16:30:08,115 - classes.services.device_service - ERROR - 'NoneType' object has no attribute 'connect'
+2026-02-12 16:30:08,116 - classes.services.device_service - ERROR - Not enable to register device DC_ANALYZER in house juajami
+2026-02-12 16:30:08,116 - classes.services.device_service - INFO - 6 devices registered successfuly!
+2026-02-12 16:30:08,116 - __main__ - INFO - start data scrapping
+2026-02-12 16:30:08,117 - __main__ - INFO - data acquisition interval: 60s
+2026-02-12 16:30:08,651 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:30:08,652 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:09,683 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:30:09,684 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:10,701 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:30:10,701 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:11,707 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:30:11,708 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:12,725 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:30:12,726 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:16,798 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:30:16,799 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:17,815 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:30:17,816 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:21,865 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:30:21,866 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:22,889 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:30:22,889 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:26,955 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:30:26,956 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:27,983 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:30:27,984 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:29,000 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:30:29,033 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:30,054 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:30:30,055 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:31,081 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:30:31,081 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:32,110 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:30:32,111 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:33,114 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:30:33,114 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:34,128 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:30:34,129 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:35,140 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:30:35,140 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:36,158 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:30:36,158 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:37,187 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:30:37,224 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:38,263 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:30:38,264 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:42,339 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-02-12 16:30:42,339 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:30:46,419 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-02-12 16:30:46,419 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:23,595 - __main__ - INFO - start initializing...
+2026-02-12 16:35:23,799 - classes.services.device_service - ERROR - 'NoneType' object has no attribute 'connect'
+2026-02-12 16:35:23,800 - classes.services.device_service - ERROR - Not enable to register device DC_ANALYZER in house juajami
+2026-02-12 16:35:23,801 - classes.services.device_service - INFO - 6 devices registered successfuly!
+2026-02-12 16:35:23,801 - __main__ - INFO - start data scrapping
+2026-02-12 16:35:23,802 - __main__ - INFO - data acquisition interval: 60s
+2026-02-12 16:35:24,343 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:35:24,344 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:25,368 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:35:25,369 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:26,386 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:35:26,386 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:27,417 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:35:27,417 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:28,434 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:35:28,434 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:32,507 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:35:32,508 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:33,536 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:35:33,544 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:37,622 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:35:37,622 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:38,648 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:35:38,649 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:42,731 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:35:42,731 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:43,761 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:35:43,762 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:44,787 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:35:44,788 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:45,818 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:35:45,818 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:46,844 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:35:46,845 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:47,873 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:35:47,873 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:48,889 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:35:48,890 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:49,902 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:35:49,902 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:50,929 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:35:50,930 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:51,949 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:35:51,949 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:52,965 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:35:52,966 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:53,994 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:35:53,995 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:35:58,066 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-02-12 16:35:58,067 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:36:02,122 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-02-12 16:36:02,123 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:06,197 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:37:06,197 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:07,202 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:37:07,203 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:08,232 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:37:08,233 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:09,245 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:37:09,246 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:10,259 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:37:10,259 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:14,338 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:37:14,338 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:15,355 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-02-12 16:37:15,356 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:19,427 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:37:19,427 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:20,456 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-02-12 16:37:20,457 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:24,524 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:37:24,525 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:25,556 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:37:25,557 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:26,572 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:37:26,573 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:27,589 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:37:27,591 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:28,620 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:37:28,621 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:29,637 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:37:29,638 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:30,666 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:37:30,667 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:31,680 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:37:31,681 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:32,712 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:37:32,713 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:33,743 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:37:33,744 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:34,774 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:37:34,775 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:35,804 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-02-12 16:37:35,805 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:39,886 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-02-12 16:37:39,887 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:37:43,942 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-02-12 16:37:43,944 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:40:45,267 - __main__ - INFO - start initializing...
+2026-02-12 16:40:45,474 - classes.services.device_service - ERROR - 'NoneType' object has no attribute 'connect'
+2026-02-12 16:40:45,474 - classes.services.device_service - ERROR - Not enable to register device DC_ANALYZER in house juajami
+2026-02-12 16:40:45,475 - classes.services.device_service - INFO - 6 devices registered successfuly!
+2026-02-12 16:40:45,476 - __main__ - INFO - start data scrapping
+2026-02-12 16:40:45,476 - __main__ - INFO - data acquisition interval: 60s
+2026-02-12 16:40:46,015 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:40:46,015 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:40:47,024 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:40:47,025 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:40:48,040 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:40:48,040 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:40:49,058 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:40:49,059 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 16:40:50,083 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 16:40:50,084 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 17:00:24,575 - __main__ - INFO - start initializing...
+2026-02-12 17:00:24,789 - classes.services.device_service - ERROR - 'NoneType' object has no attribute 'connect'
+2026-02-12 17:00:24,790 - classes.services.device_service - ERROR - Not enable to register device DC_ANALYZER in house juajami
+2026-02-12 17:00:24,791 - classes.services.device_service - INFO - 6 devices registered successfuly!
+2026-02-12 17:00:24,791 - __main__ - INFO - start data scrapping
+2026-02-12 17:00:24,792 - __main__ - INFO - data acquisition interval: 60s
+2026-02-12 17:00:25,329 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 17:00:25,334 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 17:00:26,344 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 17:00:26,345 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-02-12 17:00:27,373 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-02-12 17:00:27,373 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:25:43,207 - __main__ - INFO - start initializing...
+2026-03-09 13:25:43,519 - classes.services.device_service - ERROR - 'NoneType' object has no attribute 'connect'
+2026-03-09 13:25:43,519 - classes.services.device_service - ERROR - Not enable to register device DC_ANALYZER in house juajami
+2026-03-09 13:25:43,519 - classes.services.device_service - INFO - 6 devices registered successfuly!
+2026-03-09 13:25:43,519 - __main__ - INFO - start data scrapping
+2026-03-09 13:25:43,519 - __main__ - INFO - data acquisition interval: 60s
+2026-03-09 13:25:44,061 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:25:44,061 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:25:45,079 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:25:45,080 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:25:46,106 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:25:46,107 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:25:47,135 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:25:47,135 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:25:48,151 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:25:48,151 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:25:52,197 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-03-09 13:25:52,197 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:25:53,223 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-03-09 13:25:53,223 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:25:57,291 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-03-09 13:25:57,291 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:25:58,308 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-03-09 13:25:58,308 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:02,364 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:26:02,364 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:03,376 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:26:03,376 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:04,401 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:26:04,401 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:05,416 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:26:05,416 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:06,428 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:26:06,428 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:07,448 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:26:07,448 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:08,464 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:26:08,464 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:09,482 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:26:09,482 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:10,493 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:26:10,493 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:11,501 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:26:11,501 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:12,512 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:26:12,512 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:13,528 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:26:13,528 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:17,594 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-03-09 13:26:17,594 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:26:21,655 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-03-09 13:26:21,655 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:25,725 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:27:25,726 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:26,752 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:27:26,753 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:27,783 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:27:27,783 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:28,811 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:27:28,811 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:29,830 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:27:29,830 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:33,901 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-03-09 13:27:33,901 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:34,913 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-03-09 13:27:34,914 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:38,987 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-03-09 13:27:38,987 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:40,011 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-03-09 13:27:40,011 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:44,080 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:27:44,080 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:45,099 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:27:45,099 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:46,115 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:27:46,115 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:47,131 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:27:47,131 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:48,140 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:27:48,140 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:49,167 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:27:49,167 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:50,180 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:27:50,180 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:51,191 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:27:51,191 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:52,209 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:27:52,213 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:53,228 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:27:53,228 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:54,236 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:27:54,236 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:55,251 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:27:55,251 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:27:59,329 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-03-09 13:27:59,329 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:28:03,401 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-03-09 13:28:03,401 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:07,453 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:29:07,454 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:08,483 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:29:08,484 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:09,508 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:29:09,510 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:10,531 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:29:10,531 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:11,561 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:29:11,562 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:15,630 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-03-09 13:29:15,631 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:16,660 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-03-09 13:29:16,661 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:20,789 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-03-09 13:29:20,789 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:21,807 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-03-09 13:29:21,807 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:25,884 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:29:25,884 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:26,899 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:29:26,899 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:27,908 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:29:27,908 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:28,930 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:29:28,931 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:29,957 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:29:29,958 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:30,971 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:29:30,971 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:31,979 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:29:31,979 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:33,003 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:29:33,003 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:34,024 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:29:34,024 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:35,039 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:29:35,040 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:36,053 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:29:36,054 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:37,083 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:29:37,084 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:41,151 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-03-09 13:29:41,152 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:29:45,225 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-03-09 13:29:45,226 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:30:49,307 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:30:49,307 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:30:50,313 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:30:50,313 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:30:51,329 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:30:51,329 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:30:52,341 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:30:52,341 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:30:53,358 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:30:53,358 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:30:57,434 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-03-09 13:30:57,436 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:30:58,455 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-03-09 13:30:58,456 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:02,517 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-03-09 13:31:02,517 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:03,545 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-03-09 13:31:03,546 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:07,607 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:31:07,608 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:08,637 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:31:08,638 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:09,658 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:31:09,658 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:10,669 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:31:10,669 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:11,691 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:31:11,692 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:12,720 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:31:12,721 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:13,741 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:31:13,741 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:14,758 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:31:14,758 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:15,770 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:31:15,770 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:16,783 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:31:16,783 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:17,796 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:31:17,796 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:18,811 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:31:18,811 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:22,879 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-03-09 13:31:22,879 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:31:26,935 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-03-09 13:31:26,935 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:31,000 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:32:31,001 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:32,012 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:32:32,012 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:33,020 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:32:33,020 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:34,044 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:32:34,045 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:35,061 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:32:35,062 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:39,126 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-03-09 13:32:39,127 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:40,161 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-03-09 13:32:40,161 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:44,220 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-03-09 13:32:44,220 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:45,237 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-03-09 13:32:45,237 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:49,290 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:32:49,290 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:50,308 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:32:50,308 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:51,320 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:32:51,320 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:52,340 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:32:52,340 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:53,345 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:32:53,345 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:54,359 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:32:54,359 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:55,378 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:32:55,378 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:56,402 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:32:56,404 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:57,431 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:32:57,432 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:58,450 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:32:58,450 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:32:59,472 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:32:59,472 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:33:00,502 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:33:00,502 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:33:04,565 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-03-09 13:33:04,566 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:33:08,635 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-03-09 13:33:08,635 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:12,733 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:34:12,734 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:13,752 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:34:13,752 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:14,768 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:34:14,768 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:15,791 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:34:15,791 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:16,811 - classes.devices.modbus_devices.pv_analyzer - ERROR - Failed to get data from PV_ANALYZER
+2026-03-09 13:34:16,811 - classes.devices.modbus_devices.pv_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:20,856 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-03-09 13:34:20,856 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:21,883 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME1_TEMP
+2026-03-09 13:34:21,884 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:25,949 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-03-09 13:34:25,949 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:26,959 - classes.devices.modbus_devices.temperature - ERROR - Failed to get data from HOME2_TEMP
+2026-03-09 13:34:26,959 - classes.devices.modbus_devices.temperature - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:31,019 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:34:31,019 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:32,050 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:34:32,050 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:33,057 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:34:33,057 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:34,076 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:34:34,076 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:35,081 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:34:35,081 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:36,093 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:34:36,094 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:37,111 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:34:37,111 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:38,126 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:34:38,127 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:39,140 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:34:39,164 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:40,202 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:34:40,202 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:41,215 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:34:41,216 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:42,243 - classes.devices.modbus_devices.grid_analyzer - ERROR - Failed to get data from GRID_ANALYZER
+2026-03-09 13:34:42,244 - classes.devices.modbus_devices.grid_analyzer - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:46,323 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_1
+2026-03-09 13:34:46,323 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)
+2026-03-09 13:34:50,384 - classes.devices.modbus_devices.rtu_devices - ERROR - Failed to get data from LUX_2
+2026-03-09 13:34:50,384 - classes.devices.modbus_devices.rtu_devices - ERROR - No communication with the instrument (no answer)

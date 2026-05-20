@@ -1,0 +1,26 @@
+version: "3.8"
+
+services:
+  data-service:
+    container_name: data-service
+    build:
+      context: .
+    command: python3 main.py
+    environment:
+      PYTHONUNBUFFERED: "1"
+      DB_ADDRESS: ${DB_ADDRESS}
+      DB_PORT: ${DB_PORT}
+      DB_KEYSPACE: ${DB_KEYSPACE}
+      DB_TABLE: ${DB_TABLE}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+    privileged: true
+    devices:
+      - /dev/ttyUSB0:/dev/ttyUSB0
+    networks:
+      - edgenet
+    restart: unless-stopped
+
+networks:
+  edgenet:
+    external: true

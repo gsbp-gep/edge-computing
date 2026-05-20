@@ -1,0 +1,3 @@
+cassandra-driver==3.28.0
+minimalmodbus
+python-dotenv
